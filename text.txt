@@ -59,3 +59,16 @@
   </div>
 </body>
 </html>
+
+//js
+
+let choosen = document.querySelector('input[name="mortgage-type"]:checked')
+
+let forMonthly = Number(mortgageRate.value / 12);
+  let numberOfPayments = Number(mortgageTerm.value * 12);
+  const forRepayment = function () {
+    return;
+    (Number(mortgageAmount.value) *
+      (forMonthly * Math, pow(1 + forMonthly, numberOfPayments))) /
+      ((1 + forMonthly) ** numberOfPayments - 1);
+  };

@@ -13,37 +13,39 @@
           <h3>Mortgage Calculator</h3>
           <a href="#">Clear All</a>
         </div>
+        <form action="">
         <div class="calculator">
           <div class="amount">
             <p>Mortgage Amount</p>
             <span>$</span>
-            <input type="number" placeholder="300,000" />
+            <input type="number" placeholder="300,000" class="mortgage-amount" required/>
           </div>
           <div class="term-rate">
             <div class="term">
               <p>Mortgage Term</p>
-              <input type="number" placeholder="25" />
+              <input type="number" placeholder="25" class="mortgage-term" required />
               <span>years</span>
             </div>
             <div class="rate">
               <p>Interest Rate</p>
-              <input type="number" placeholder="5.25" />
+              <input type="number" placeholder="5.25" class="mortgage-rate" required/>
               <span>%</span>
             </div>
           </div>
           <div class="Mortgage-type">
             <p>Mortgage Type</p>
             <div class="check-one">
-              <input type="radio" />
+              <input type="radio" name="mortgage-type" class="repayment" required/>
               <span>Repayment</span>
             </div>
             <div class="check-two">
-              <input type="radio" />
+              <input type="radio" name="mortgage-type" class="interst-only" required/>
               <span>Interest only</span>
             </div>
           </div>
           <button class="calc-repayments"><img src="icon-calculator.svg" alt="">Calculate Repayments</button>
         </div>
+        </form>
       </section>
 
       <section class="right">
