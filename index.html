@@ -11,45 +11,71 @@
       <section class="left">
         <div class="title">
           <h3>Mortgage Calculator</h3>
-          <a href="#">Clear All</a>
+          <span class="clear">Clear All</span>
         </div>
-        <form action="">
-        <div class="calculator">
-          <div class="amount">
-            <p>Mortgage Amount</p>
-            <span>$</span>
-            <input type="number" placeholder="300,000" class="mortgage-amount" required/>
+        <form class="form">
+          <div class="calculator">
+            <div class="amount">
+              <p>Mortgage Amount</p>
+              <span>$</span>
+              <input
+                type="number"
+                placeholder="300,000"
+                class="mortgage-amount"
+                required
+              />
+            </div>
+            <div class="term-rate">
+              <div class="term">
+                <p>Mortgage Term</p>
+                <input
+                  type="number"
+                  placeholder="25"
+                  class="mortgage-term"
+                  required
+                />
+                <span>years</span>
+              </div>
+              <div class="rate">
+                <p>Interest Rate</p>
+                <input
+                  type="number"
+                  placeholder="5.25"
+                  class="mortgage-rate"
+                  required
+                />
+                <span>%</span>
+              </div>
+            </div>
+            <div class="Mortgage-type">
+              <p>Mortgage Type</p>
+              <div class="check-one">
+                <input
+                  type="radio"
+                  name="mortgage-type"
+                  class="repayment"
+                  required
+                />
+                <span>Repayment</span>
+              </div>
+              <div class="check-two">
+                <input
+                  type="radio"
+                  name="mortgage-type"
+                  class="interst-only"
+                  required
+                />
+                <span>Interest only</span>
+              </div>
+            </div>
+            <button class="calc-repayments" type="submit">
+              <img src="icon-calculator.svg" alt="" />Calculate Repayments
+            </button>
           </div>
-          <div class="term-rate">
-            <div class="term">
-              <p>Mortgage Term</p>
-              <input type="number" placeholder="25" class="mortgage-term" required />
-              <span>years</span>
-            </div>
-            <div class="rate">
-              <p>Interest Rate</p>
-              <input type="number" placeholder="5.25" class="mortgage-rate" required/>
-              <span>%</span>
-            </div>
-          </div>
-          <div class="Mortgage-type">
-            <p>Mortgage Type</p>
-            <div class="check-one">
-              <input type="radio" name="mortgage-type" class="repayment" required/>
-              <span>Repayment</span>
-            </div>
-            <div class="check-two">
-              <input type="radio" name="mortgage-type" class="interst-only" required/>
-              <span>Interest only</span>
-            </div>
-          </div>
-          <button class="calc-repayments"><img src="icon-calculator.svg" alt="">Calculate Repayments</button>
-        </div>
         </form>
       </section>
 
       <section class="right">
-       
         <div class="inactive-state">
           <img src="illustration-empty.svg" alt="calculator" />
           <h4>Results shown here</h4>
@@ -68,11 +94,11 @@
           <div class="monthly-repayment">
             <div class="your-monthly-repayment">
               <p>Your monthly repayments</p>
-              <span>0.00</span>
+              <span class="total">0.00</span>
             </div>
             <div class="your-yearly-repayment">
               <p>Total you'll repay over the term</p>
-              <span>0.00</span>
+              <span class="monthly">0.00</span>
             </div>
           </div>
         </div>

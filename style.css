@@ -33,7 +33,7 @@ body{
 .container > .left > .title{
     display: flex;
     align-items: center;
-    gap: 9rem;
+    gap: 5rem;
 }
 
 .calculator {
@@ -48,16 +48,20 @@ body{
     padding: 1rem;
     border-radius: 5px;
     border: 1px solid hsl(203, 41%, 72%);
+    outline: none;
+    cursor: pointer;
 }
 
 .title h3{
     font-size: 1rem;
 }
 
-.title a{
+.title .clear{
     font-size: 9px;
     font-weight: 550;
     color: hsl(200, 24%, 40%);
+    text-decoration: underline;
+    cursor: pointer;
 }
 
 .amount{
@@ -68,11 +72,10 @@ body{
 }
 
 .amount input{
-    padding: 1rem 3rem;
+    padding: 1rem 2rem;
 }
 
 .amount > input::placeholder{
-    padding: 1rem;
     font-weight: 700;
 }
 .amount > span{
@@ -128,6 +131,7 @@ body{
     padding: 0.5rem;
     border-radius: 5px;
     outline: none;
+    cursor: pointer;
 }
 
 button{
